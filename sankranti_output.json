@@ -1,0 +1,93 @@
+{
+    "analysis_date": "2026-12-05",
+    "states": {
+        "Andhra Pradesh": {
+            "key_findings": [
+                {
+                    "finding": "Regional messaging and local language campaign planning noted for WhatsApp marketing during Sankranti.",
+                    "evidence_label": "Forecast"
+                },
+                {
+                    "finding": "Business outlook relies heavily on regional consumer engagement and festive retail preparation.",
+                    "evidence_label": "Forecast"
+                }
+            ],
+            "sentiment_score": null
+        },
+        "Telangana": {
+            "key_findings": [
+                {
+                    "finding": "Small businesses and shops coordinate promotional offers aligned with festival calendar dates.",
+                    "evidence_label": "Forecast"
+                },
+                {
+                    "finding": "Holiday dates and festival timing schedules are monitored locally by urban retail merchants.",
+                    "evidence_label": "Forecast"
+                }
+            ],
+            "sentiment_score": null
+        },
+        "Tamil Nadu": {
+            "key_findings": [
+                {
+                    "finding": "Village homestays and cultural tourism itineraries offer structured visitor experiences for the four-day harvest festival.",
+                    "evidence_label": "Forecast"
+                },
+                {
+                    "finding": "Local markets experience traditional purchasing activity for sugarcane, turmeric, and vegetables.",
+                    "evidence_label": "Forecast"
+                }
+            ],
+            "sentiment_score": null
+        },
+        "Kerala": {
+            "key_findings": [
+                {
+                    "finding": "Pilgrimage tourism peaks during the Mandala-Makaravilakku season with temple visits managed via virtual queues.",
+                    "evidence_label": "Confirmed_2027"
+                },
+                {
+                    "finding": "Hospitality and travel sectors accommodate heavy seasonal movement centered around Sabarimala.",
+                    "evidence_label": "Confirmed_2027"
+                }
+            ],
+            "sentiment_score": 6
+        },
+        "Karnataka": {
+            "key_findings": [
+                {
+                    "finding": "Rural districts organize traditional cattle fairs and car festivals (jatras) during the Suggi harvest period.",
+                    "evidence_label": "Forecast"
+                },
+                {
+                    "finding": "Specialty retail demand exists for traditional festive food items like ellu-bella and sakkare acchu.",
+                    "evidence_label": "Forecast"
+                }
+            ],
+            "sentiment_score": null
+        }
+    },
+    "consolidated_summary": "South Indian harvest and festival periods in January 2027 present varied activity, ranging from structured temple pilgrimage tourism in Kerala to regional retail promotions, agricultural market traditions, and rural fairs across Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka.",
+    "sources": [
+        {
+            "url": "https://upscaleup.io/blog/makar-sankranti-whatsapp-marketing-lohri-pongal-and-uttarayan-campaign-ideas-for-2027",
+            "title": "Makar Sankranti WhatsApp Marketing: Lohri, Pongal and Uttarayan Campaign Ideas for 2027"
+        },
+        {
+            "url": "https://www.instagram.com/p/DgSXY9KErn7",
+            "title": "Kayastra · Marketing & Tech on Instagram"
+        },
+        {
+            "url": "https://wanderlustblog.github.io/blog/pongal-2027-tamil-nadu-travel-guide.html",
+            "title": "Pongal 2027 Tamil Nadu Travel Guide | WanderLust Blog"
+        },
+        {
+            "url": "https://traveltriangle.com/blog/festivals-in-kerala",
+            "title": "18 Famous Festivals in Kerala: 2026-27 Dates & Calendar"
+        },
+        {
+            "url": "https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts",
+            "title": "Makara Sankranti in Karnataka: Ellu-Bella, Suggi, Customs"
+        }
+    ]
+}
