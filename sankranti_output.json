@@ -1,0 +1,56 @@
+{
+    "analysis_date": "2026-12-05",
+    "states": {
+        "Andhra Pradesh": {
+            "key_findings": [
+                "Regional marketing campaigns target sweet shops, caterers, and clothing stores for Sankranti. [Forecast, https://upscaleup.io/blog/makar-sankranti-whatsapp-marketing-lohri-pongal-and-uttarayan-campaign-ideas-for-2027]",
+                "Sankranti greetings and customer segments are planned in Telugu. [Forecast, https://upscaleup.io/blog/makar-sankranti-whatsapp-marketing-lohri-pongal-and-uttarayan-campaign-ideas-for-2027]"
+            ],
+            "sentiment_score": null,
+            "sources": [
+                "https://upscaleup.io/blog/makar-sankranti-whatsapp-marketing-lohri-pongal-and-uttarayan-campaign-ideas-for-2027"
+            ]
+        },
+        "Telangana": {
+            "key_findings": [
+                "Shop marketing campaigns and festival dates are tracked for Hyderabad. [Forecast, https://www.instagram.com/p/DgSXY9KErn7]",
+                "Official state holiday lists determine the exact festival holiday schedule in December. [Forecast, https://www.instagram.com/p/DgSXY9KErn7]"
+            ],
+            "sentiment_score": null,
+            "sources": [
+                "https://www.instagram.com/p/DgSXY9KErn7"
+            ]
+        },
+        "Tamil Nadu": {
+            "key_findings": [
+                "Village homestays and cultural tourism are highlighted for the Pongal festival. [Forecast, https://wanderlustblog.github.io/blog/pongal-2027-tamil-nadu-travel-guide.html]",
+                "Markets experience demand for sugarcane, turmeric, and vegetables during the four-day celebration. [Forecast, https://wanderlustblog.github.io/blog/pongal-2027-tamil-nadu-travel-guide.html]"
+            ],
+            "sentiment_score": null,
+            "sources": [
+                "https://wanderlustblog.github.io/blog/pongal-2027-tamil-nadu-travel-guide.html"
+            ]
+        },
+        "Kerala": {
+            "key_findings": [
+                "Pilgrimage tourism peaks during the Mandala-Makaravilakku season at Sabarimala. [Historical, https://traveltriangle.com/blog/festivals-in-kerala]",
+                "Virtual queue bookings are managed through the Travancore Devaswom Board for Makaravilakku. [Confirmed_2027, https://traveltriangle.com/blog/festivals-in-kerala]"
+            ],
+            "sentiment_score": null,
+            "sources": [
+                "https://traveltriangle.com/blog/festivals-in-kerala"
+            ]
+        },
+        "Karnataka": {
+            "key_findings": [
+                "Rural districts organize car festivals and cattle fairs such as the Siddheshwar Jatre in Vijayapura. [Forecast, https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts]",
+                "Local retail trade involves traditional items like ellu-bella, sugarcane, and sakkare acchu. [Historical, https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts]"
+            ],
+            "sentiment_score": null,
+            "sources": [
+                "https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts"
+            ]
+        }
+    },
+    "consolidated_summary": "Across South India, Sankranthi and Pongal 2027 preparations involve localized retail promotions, traditional agricultural harvest celebrations, village tourism offerings, and organized pilgrimage management in Kerala, while specific business sentiment scores remain unquantified due to a lack of direct financial performance metrics."
+}
