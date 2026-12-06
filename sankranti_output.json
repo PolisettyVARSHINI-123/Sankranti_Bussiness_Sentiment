@@ -1,0 +1,94 @@
+{
+    "analysis_date": "2026-12-06",
+    "festival": "Sankranthi and Pongal 2027",
+    "states": [
+        {
+            "state": "Andhra Pradesh",
+            "festival_name": "Sankranthi",
+            "findings": [
+                {
+                    "finding": "The Sankranthi 2027 box-office race is growing increasingly competitive as major film projects, including actor Suriya, line up for the festive season.",
+                    "evidence_type": "Confirmed_2027",
+                    "source_url": "https://www.greatandhra.com/movies/sankranthi-2027-gets-crowded-as-suriya-joins-the-race"
+                }
+            ],
+            "sentiment_score": null,
+            "score_reason": "Box-office competition is strong, but overall commercial sentiment cannot be scored reliably without direct business metrics."
+        },
+        {
+            "state": "Telangana",
+            "festival_name": "Sankranthi",
+            "findings": [
+                {
+                    "finding": "Travel demand from Hyderabad to Andhra Pradesh and Telangana for Sankranti 2027 is extremely high, with train tickets fully booked two months in advance and long waiting lists.",
+                    "evidence_type": "Confirmed_2027",
+                    "source_url": "https://www.facebook.com/TeluguPoliticalConnects/videos/sankranti-2027-%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B0%97%E0%B0%95%E0%B1%81-%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B1%81-%E0%B0%A8%E0%B1%86%E0%B0%B2%E0%B0%B2-%E0%B0%AE%E0%B1%81%E0%B0%82%E0%B0%A6%E0%B1%87-%E0%B0%AB%E0%B1%81%E0%B0%B2%E0%B1%8D-%E0%B0%B0%E0%B1%88%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%B2%E0%B1%8B-%E0%B0%9F%E0%B0%BF%E0%B0%95%E0%B1%86%E0%B0%9F%E0%B1%8D%E0%B0%B2%E0%B1%81-%E0%B0%A8%E0%B0%BF%E0%B0%B2%E0%B1%8D-fully-booked-t/994043153201194"
+                }
+            ],
+            "sentiment_score": null,
+            "score_reason": "High travel demand indicates strong festive movement, but lacks broader retail or economic sentiment scores."
+        },
+        {
+            "state": "Tamil Nadu",
+            "festival_name": "Pongal",
+            "findings": [
+                {
+                    "finding": "Marketing calendars for Pongal 2027 outline active retail campaigns across textiles, sweet shops, bakeries, and home goods.",
+                    "evidence_type": "Confirmed_2027",
+                    "source_url": "https://kiwitri.com/blog/tamil-nadu-festival-marketing-calendar-2027"
+                }
+            ],
+            "sentiment_score": null,
+            "score_reason": "Retail marketing plans are underway, but specific financial or business performance data is absent."
+        },
+        {
+            "state": "Kerala",
+            "festival_name": "Makaravilakku",
+            "findings": [
+                {
+                    "finding": "About half a million devotees are estimated to visit Sabarimala for the Makaravilakku festival season.",
+                    "evidence_type": "Forecast",
+                    "source_url": "https://grandtemples.com/occasions/makaravilakku-sabarimala"
+                }
+            ],
+            "sentiment_score": null,
+            "score_reason": "Visitor volume estimates are noted, but direct business or economic sentiment metrics are not available."
+        },
+        {
+            "state": "Karnataka",
+            "festival_name": "Makara Sankranti",
+            "findings": [
+                {
+                    "finding": "Rural districts in Karnataka plan to hold traditional car festivals and cattle fairs during Sankranti.",
+                    "evidence_type": "Confirmed_2027",
+                    "source_url": "https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts"
+                }
+            ],
+            "sentiment_score": null,
+            "score_reason": "Traditional events are scheduled, but business sentiment data is insufficient for scoring."
+        }
+    ],
+    "consolidated_summary": "Sankranthi and Pongal 2027 preparations show high early engagement across South India, highlighted by heavy advance train bookings from Hyderabad, a crowded film release slate in Andhra Pradesh, active retail marketing schedules in Tamil Nadu, large devotee inflows for Makaravilakku in Kerala, and traditional festival planning in Karnataka.",
+    "sources": [
+        {
+            "title": "Sankranthi 2027 Gets Crowded As Suriya Joins The Race - Great Andhra",
+            "url": "https://www.greatandhra.com/movies/sankranthi-2027-gets-crowded-as-suriya-joins-the-race"
+        },
+        {
+            "title": "Telugu Political Connects on Facebook: \"Sankranti 2027 : పండగకు రెండు నెలల ముందే ఫుల్.. రైళ్లలో టికెట్లు నిల్! | Fully Booked Two Months Bef…\"",
+            "url": "https://www.facebook.com/TeluguPoliticalConnects/videos/sankranti-2027-%E0%B0%AA%E0%B0%82%E0%B0%A1%E0%B0%97%E0%B0%95%E0%B1%81-%E0%B0%B0%E0%B1%86%E0%B0%82%E0%B0%A1%E0%B1%81-%E0%B0%A8%E0%B1%86%E0%B0%B2%E0%B0%B2-%E0%B0%AE%E0%B1%81%E0%B0%82%E0%B0%A6%E0%B1%87-%E0%B0%AB%E0%B1%81%E0%B0%B2%E0%B1%8D-%E0%B0%B0%E0%B1%88%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B0%B2%E0%B1%8B-%E0%B0%9F%E0%B0%BF%E0%B0%95%E0%B1%86%E0%B0%9F%E0%B1%8D%E0%B0%B2%E0%B1%81-%E0%B0%A8%E0%B0%BF%E0%B0%B2%E0%B1%8D-fully-booked-t/994043153201194"
+        },
+        {
+            "title": "Tamil Nadu Festival Marketing Calendar 2027: Pongal to Karthigai Deepam | KiwiTri",
+            "url": "https://kiwitri.com/blog/tamil-nadu-festival-marketing-calendar-2027"
+        },
+        {
+            "title": "Makaravilakku 2027 Date: Sabarimala Makara Jyothi Guide",
+            "url": "https://grandtemples.com/occasions/makaravilakku-sabarimala"
+        },
+        {
+            "title": "Makara Sankranti in Karnataka: Ellu-Bella, Suggi, Customs",
+            "url": "https://hindutone.com/festivals/makara-sankranti-the-divine-harvest-festival-sacred-to-kannada-hearts"
+        }
+    ]
+}
